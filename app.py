@@ -78,3 +78,13 @@ def complete(i):
 def add_member():
     members.append(request.form["name"])
     return redirect("/")
+
+def test_add_task():
+    client = app.test_client()
+    client.post("/tasks", data={"title": "Buy milk", "owner": "Ali"})
+    assert "Buy milk" in client.get("/").get_data(as_text=True)
+
+def test_add_member():
+    client = app.test_client()
+    client.post("/members", data={"name": "Omar"})
+    assert "Omar" in client.get("/").get_data(as_text=True)
