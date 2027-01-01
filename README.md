@@ -1,2 +1,2 @@
-# My Task App
-testing ci/cd
+Task Management Application – CI/CD Pipeline Testing
+
