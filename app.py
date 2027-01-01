@@ -3,7 +3,7 @@ from flask import Flask, redirect, render_template_string, request
 app = Flask(__name__)
 
 # Data is kept in memory, so it resets when the app restarts
-tasks = [{"title": "Write Dockerfile", "owner": "Ali", "done": True},
+tasks = [{"title": "Write", "owner": "Ali", "done": True},
          {"title": "Set up Jenkins", "owner": "Sara", "done": False}]
 members = ["Ali", "Sara"]
 
